@@ -48,14 +48,24 @@ I build plugins, skills and harnesses for coding agents like **Claude Code** and
 - **[Radar-Research](https://github.com/chipfighter/Radar-Research)** — a local research agent that reads *every* source in a list you curate (RSS, arXiv, GitHub, HN, Reddit) and cites each line
 - **[rag_diff](https://github.com/chipfighter/rag_diff)** — regression testing and debugging CLI for RAG pipelines: context diffing, cached LLM judges, root-cause triage
 
-### 🎬 AIGC skills
+<!-- skills:start -->
+### 🎞️ Skills
 
-**[aigc-skills](https://github.com/chipfighter/aigc-skills)** — the skill library I use every day to direct AI image and video work in Claude Code and Codex. Nine skills take an idea from *what the audience should feel* to shots, prompts and sound. <sub>(docs in Chinese)</sub>
+The agent skills I use every day in Claude Code and Codex, in four repos by type. Each frame is one skill.<br><sub>Docs in Chinese · 中文文档</sub>
 
-- **Plan** — [long-video-workflow](https://github.com/chipfighter/aigc-skills/tree/main/skills/long-video-workflow) sets the direction for a 1–2 minute film, splits it into scenes, and builds it segment by segment
-- **Design** — [storyboard-preview](https://github.com/chipfighter/aigc-skills/tree/main/skills/storyboard-preview) (shot tables, SVG composition sketches, preview frames) · [white-model-animation](https://github.com/chipfighter/aigc-skills/tree/main/skills/white-model-animation) (3D blocking for camera paths and staging) · [aigc-learning-skill](https://github.com/chipfighter/aigc-skills/tree/main/skills/aigc-learning-skill)
-- **Generate** — [image-prompt](https://github.com/chipfighter/aigc-skills/tree/main/skills/image-prompt) (ideas into photographic language) · [video-prompt](https://github.com/chipfighter/aigc-skills/tree/main/skills/video-prompt) (acting and camera, for Seedance, Kling and more) · [natural-emotional-performance](https://github.com/chipfighter/aigc-skills/tree/main/skills/natural-emotional-performance)
-- **Check & finish** — [image-spec-check](https://github.com/chipfighter/aigc-skills/tree/main/skills/image-spec-check) (a requirements checklist, crop-checked on every image) · [post-production-sound](https://github.com/chipfighter/aigc-skills/tree/main/skills/post-production-sound) (layered SFX and mixing)
+<a href="https://github.com/chipfighter/aigc-skills"><img src="https://raw.githubusercontent.com/chipfighter/aigc-skills/main/assets/card.svg" width="100%" alt="aigc-skills: Direct AI image and video like a film crew. (9 skills)"></a>
+<sub>[long-video-workflow](https://github.com/chipfighter/aigc-skills/tree/main/skills/long-video-workflow) · [aigc-learning-skill](https://github.com/chipfighter/aigc-skills/tree/main/skills/aigc-learning-skill) · [storyboard-preview](https://github.com/chipfighter/aigc-skills/tree/main/skills/storyboard-preview) · [white-model-animation](https://github.com/chipfighter/aigc-skills/tree/main/skills/white-model-animation) · [natural-emotional-performance](https://github.com/chipfighter/aigc-skills/tree/main/skills/natural-emotional-performance) · [image-prompt](https://github.com/chipfighter/aigc-skills/tree/main/skills/image-prompt) · [video-prompt](https://github.com/chipfighter/aigc-skills/tree/main/skills/video-prompt) · [image-spec-check](https://github.com/chipfighter/aigc-skills/tree/main/skills/image-spec-check) · [post-production-sound](https://github.com/chipfighter/aigc-skills/tree/main/skills/post-production-sound)</sub>
+
+<a href="https://github.com/chipfighter/video-skills"><img src="https://raw.githubusercontent.com/chipfighter/video-skills/main/assets/card.svg" width="100%" alt="video-skills: Stylized short videos, made with code. (2 skills)"></a>
+<sub>[video-style-recipes](https://github.com/chipfighter/video-skills/tree/main/skills/video-style-recipes) · [video-reference-breakdown](https://github.com/chipfighter/video-skills/tree/main/skills/video-reference-breakdown)</sub>
+
+<a href="https://github.com/chipfighter/design-skills"><img src="https://raw.githubusercontent.com/chipfighter/design-skills/main/assets/card.svg" width="100%" alt="design-skills: UI and brand marks: direction before pixels. (2 skills)"></a>
+<sub>[ui-design-direction](https://github.com/chipfighter/design-skills/tree/main/skills/ui-design-direction) · [logo-image-assist](https://github.com/chipfighter/design-skills/tree/main/skills/logo-image-assist)</sub>
+
+<a href="https://github.com/chipfighter/workflow-skills"><img src="https://raw.githubusercontent.com/chipfighter/workflow-skills/main/assets/card.svg" width="100%" alt="workflow-skills: So the next AI session can pick up the work. (2 skills)"></a>
+<sub>[arch-review](https://github.com/chipfighter/workflow-skills/tree/main/skills/arch-review) · [session-retro](https://github.com/chipfighter/workflow-skills/tree/main/skills/session-retro)</sub>
+
+<!-- skills:end -->
 
 ### 🧩 Full-stack agent apps
 
