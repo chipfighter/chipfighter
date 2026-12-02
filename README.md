@@ -59,8 +59,8 @@ The agent skills I use every day in Claude Code and Codex, in four repos by type
   <br><sub>[video-style-recipes](https://github.com/chipfighter/video-skills/tree/main/skills/video-style-recipes) · [video-reference-breakdown](https://github.com/chipfighter/video-skills/tree/main/skills/video-reference-breakdown)</sub>
 - **[design-skills](https://github.com/chipfighter/design-skills)** — web and app UI with scripted screenshot checks, and logos and icon sets explored with image models, then rebuilt as clean SVG
   <br><sub>[ui-design-direction](https://github.com/chipfighter/design-skills/tree/main/skills/ui-design-direction) · [logo-image-assist](https://github.com/chipfighter/design-skills/tree/main/skills/logo-image-assist)</sub>
-- **[workflow-skills](https://github.com/chipfighter/workflow-skills)** — architecture reviews that check whether future AI sessions can keep maintaining a codebase, and retros that turn your feedback into rules
-  <br><sub>[arch-review](https://github.com/chipfighter/workflow-skills/tree/main/skills/arch-review) · [session-retro](https://github.com/chipfighter/workflow-skills/tree/main/skills/session-retro)</sub>
+- **[coding-skills](https://github.com/chipfighter/coding-skills)** — engineering basics for coding agents: grill the spec before any code, test first, debug from a command that reproduces the bug, keep the codebase maintainable for the next session, and turn your feedback into rules
+  <br><sub>[spec-grill](https://github.com/chipfighter/coding-skills/tree/main/skills/spec-grill) · [test-first](https://github.com/chipfighter/coding-skills/tree/main/skills/test-first) · [bug-diagnosis](https://github.com/chipfighter/coding-skills/tree/main/skills/bug-diagnosis) · [arch-review](https://github.com/chipfighter/coding-skills/tree/main/skills/arch-review) · [session-retro](https://github.com/chipfighter/coding-skills/tree/main/skills/session-retro) · [agent-doc-writing](https://github.com/chipfighter/coding-skills/tree/main/skills/agent-doc-writing)</sub>
 
 <!-- skills:end -->
 
